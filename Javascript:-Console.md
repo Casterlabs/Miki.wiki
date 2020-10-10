@@ -1,6 +1,6 @@
 This is part of the Javascript Api documentation.
 
-### `console`
+# `console`
 #### Provides functions for logging to the system's console (not the document window)
 <br>
 
