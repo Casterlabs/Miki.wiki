@@ -1,6 +1,6 @@
 This is part of the Javascript Api documentation.
 
-### `document`
+# `document`
 #### Provides functions for writing to the document window
 <br>
 
