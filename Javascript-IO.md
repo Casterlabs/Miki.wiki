@@ -19,7 +19,7 @@ _Tests to see if a file exists, returns `true` or `false`, throws an exception i
 _Creates the specified file, throws an exception if an IO error occurs_
 
 ### `files.write(file, content)`
-_Wries the contents to a file as a string, throws an exception if an IO error occurs_
+_Writes the contents to a file as a string, throws an exception if an IO error occurs_
 
 <br>
 <br>
