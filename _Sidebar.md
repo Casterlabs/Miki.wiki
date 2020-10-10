@@ -1,0 +1,6 @@
+* [Home](https://github.com/Casterlabs/Miki/wiki)
+* [Javascript](https://github.com/Casterlabs/Miki/wiki#javascript)
+    * [Console](https://github.com/Casterlabs/Miki/wiki/Javascript-Console)
+    * [Document](https://github.com/Casterlabs/Miki/wiki/Javascript-Document)
+    * [IO](https://github.com/Casterlabs/Miki/wiki/Javascript-IO)
+    * [Store](https://github.com/Casterlabs/Miki/wiki/Javascript-Store)
